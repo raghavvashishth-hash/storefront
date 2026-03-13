@@ -17,7 +17,8 @@ import { useCheckout } from "@/checkout/hooks/use-checkout";
 import { useUser } from "@/checkout/hooks/use-user";
 import { getAddressInputData } from "@/checkout/components/address-form/utils";
 // Dummy payment gateway ID (from Saleor Dummy Payment app)
-const dummyGatewayId = "mirumee.payments.dummy";
+// const dummyGatewayId = "mirumee.payments.dummy";
+const dummyGatewayId = "saleor.io.dummy-payment-app";
 import { createQueryString } from "@/checkout/lib/utils/url";
 import { localeConfig } from "@/config/locale";
 import { MobileStickyAction } from "./mobile-sticky-action";
