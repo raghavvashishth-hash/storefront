@@ -16,7 +16,7 @@ import {
 import { useCheckout } from "@/checkout/hooks/use-checkout";
 import { useUser } from "@/checkout/hooks/use-user";
 import { getAddressInputData } from "@/checkout/components/address-form/utils";
-// Dummy payment gateway ID (from Saleor Dummy Payment app)
+// Dummy payment gateway ID (from Saleor Dummmy Payment app)
 // const dummyGatewayId = "mirumee.payments.dummy";
 const dummyGatewayId = "saleor.io.dummy-payment-app";
 import { createQueryString } from "@/checkout/lib/utils/url";
